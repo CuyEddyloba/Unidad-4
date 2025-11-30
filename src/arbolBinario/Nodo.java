@@ -5,8 +5,9 @@ package arbolBinario;
  */
 public class Nodo {
    
-    int numero;
-    
+    String valor; // Puede ser número, letra o nombre
     Nodo hijoIzquierdo;
     Nodo hijoDerecho;
 }
+
+
