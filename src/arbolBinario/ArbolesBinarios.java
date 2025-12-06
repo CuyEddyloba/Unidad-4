@@ -63,7 +63,7 @@ public class ArbolesBinarios {
         return -1;
     }
 
-    // Retorna el número de pasos hasta encontrar el valor en Inorden
+    // Retorna el número de pasos hasta encontrar el valor en Inorden                   
     public static int buscarInorden(Nodo inicia, String valor, int pasos){
         if (inicia != null){
             int izq = buscarInorden(inicia.hijoIzquierdo, valor, pasos);
